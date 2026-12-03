@@ -1,6 +1,7 @@
 # Kimi ga Aruji de Shitsuji ga Ore de — English Translation
 
 An unofficial AI-assisted English translation of the original 2007 visual novel by Minato Soft.
+https://vndb.org/v581
 
 ## Features
 
